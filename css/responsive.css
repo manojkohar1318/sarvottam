@@ -1,0 +1,217 @@
+/* ======================================
+   Responsive.css
+====================================== */
+
+/* ---------- Large Tablets ---------- */
+
+@media (max-width:1200px){
+
+.container{
+width:95%;
+}
+
+.hero h1{
+font-size:52px;
+}
+
+.section-title h2{
+font-size:38px;
+}
+
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width:992px){
+
+.top-bar{
+display:none;
+}
+
+.nav-menu{
+display:none;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.hero{
+height:auto;
+padding:170px 0 120px;
+}
+
+.hero-features{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.about .container{
+grid-template-columns:1fr;
+}
+
+.why-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.service-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.portfolio-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.stats-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.process-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.testimonial-slider{
+grid-template-columns:1fr;
+}
+
+.contact-preview .container{
+grid-template-columns:repeat(2,1fr);
+}
+
+.footer-grid{
+grid-template-columns:repeat(2,1fr);
+gap:50px;
+}
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+.section{
+padding:70px 0;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:16px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.hero-buttons{
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.btn-outline{
+margin-left:0;
+margin-top:15px;
+}
+
+.hero-features{
+display:none;
+}
+
+.section-title h2{
+font-size:30px;
+}
+
+.about-content h2{
+font-size:30px;
+}
+
+.about-list{
+grid-template-columns:1fr;
+}
+
+.why-grid{
+grid-template-columns:1fr;
+}
+
+.service-grid{
+grid-template-columns:1fr;
+}
+
+.portfolio-grid{
+grid-template-columns:1fr;
+}
+
+.stats-grid{
+grid-template-columns:1fr;
+}
+
+.process-grid{
+grid-template-columns:1fr;
+}
+
+.contact-preview .container{
+grid-template-columns:1fr;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.social-links{
+justify-content:center;
+}
+
+.cta h2{
+font-size:32px;
+}
+
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width:480px){
+
+.logo h2{
+font-size:22px;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+.section-title h2{
+font-size:26px;
+}
+
+.btn-primary,
+.btn-outline{
+
+width:100%;
+text-align:center;
+
+}
+
+.whatsapp{
+
+width:55px;
+height:55px;
+font-size:26px;
+
+}
+
+#scrollTop{
+
+width:50px;
+height:50px;
+
+}
+
+}
