@@ -20,7 +20,8 @@ window.addEventListener("scroll", () => {
 
 // =====================
 // Mobile Menu
-// =====================
+// ===================== 
+
 
 const menuBtn = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-menu");
@@ -131,6 +132,25 @@ document.querySelectorAll(".section,.service-card,.portfolio-item,.testimonial,.
     el.classList.add("fade-up");
     observer.observe(el);
 });
+
+document.querySelectorAll('.slider').forEach(slider => {
+
+    const slides = slider.querySelectorAll('.slide');
+    let index = 0;
+
+    setInterval(() => {
+
+        slides[index].classList.remove('active');
+
+        index = (index + 1) % slides.length;
+
+        slides[index].classList.add('active');
+
+    }, 3000);
+
+});
+
+
 
 /*=========================================
 FAQ ACCORDION
