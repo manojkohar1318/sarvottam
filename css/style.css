@@ -989,7 +989,7 @@ CONTACT PREVIEW
 
 .contact-preview{
     padding:90px 0;
-    background:#fff;
+    background:#e8eef9;
 }
 
 .contact-preview .container{
@@ -1000,9 +1000,11 @@ CONTACT PREVIEW
 
 .contact-card{
     text-align:center;
+    width: 100%;
     padding:35px;
+    box-shadow: #1b2b40;
     border-radius:20px;
-    background:#f8fbff;
+    background:#fff;
     transition:.35s;
 }
 
@@ -1732,4 +1734,16 @@ display:none;
 
 .contact-form button:active{
     transform:scale(.98);
+}
+.contact-info-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+.pricing-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
 }
