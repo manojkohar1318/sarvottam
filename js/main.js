@@ -296,3 +296,54 @@ behavior:"smooth"
 });
 
 },4000);
+
+// Initialize EmailJS
+(function () {
+    emailjs.init({
+        publicKey: "YpqDVxxDm8WZkaisU"
+    });
+})();
+
+// Contact Form
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const submitBtn = contactForm.querySelector("button[type='submit']");
+
+    // Save original button text
+    const originalText = submitBtn.innerHTML;
+
+    // Show loading
+    submitBtn.innerHTML = "Sending...";
+    submitBtn.disabled = true;
+
+    emailjs.sendForm(
+        "service_9vwdw6s",
+        "template_fu3yafe",
+        contactForm
+    )
+    .then(function () {
+
+        alert("✅ Thank you! Your message has been sent successfully.");
+
+        contactForm.reset();
+
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+
+    })
+    .catch(function (error) {
+
+        console.error(error);
+
+        alert("❌ Failed to send message. Please try again later.");
+
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+
+    });
+
+});
